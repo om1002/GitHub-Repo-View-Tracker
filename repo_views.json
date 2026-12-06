@@ -192,6 +192,10 @@
             "2026-12-03": {
                 "count": 0,
                 "uniques": 0
+            },
+            "2026-12-04": {
+                "count": 0,
+                "uniques": 0
             }
         },
         "cumulative_views": 13
